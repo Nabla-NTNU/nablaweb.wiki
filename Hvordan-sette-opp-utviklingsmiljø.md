@@ -32,7 +32,7 @@ Hvis du ikke allerede har lastet ned koden, går du til en mappe (via terminalen
 ```
 #!bash
 
-git clone https://bitbucket.org/webkom/nablaweb
+git clone https://github.com/NablaWebkom/nablaweb.git
 
 ```
 og tast inn brukernavnet og passordet ditt på bitbucket.
