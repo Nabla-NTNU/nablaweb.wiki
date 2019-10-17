@@ -35,7 +35,6 @@ Hvis du ikke allerede har lastet ned koden, går du til en mappe (via terminalen
 git clone https://github.com/NablaWebkom/nablaweb.git
 
 ```
-og tast inn brukernavnet og passordet ditt på bitbucket.
 Det skal nå ha dukket opp en mappe som heter nablaweb i den mappen du står i.
 
 Gå nå inn i nablaweb-mappa du akkurat laget ved å skrive
