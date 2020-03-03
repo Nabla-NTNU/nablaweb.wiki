@@ -118,7 +118,7 @@ python manage.py runserver 127.0.0.1:PORT
 hvor PORT byttes ut med et tall mellom 1024 og 65535.
 
 ## Lorem ipsum mm. ##
-Viss du vil fylle opp nettsiden med eksempelinnhold (kan være greit for å teste åssen ting fungerer), kan du skrive
+Om du vil fylle opp nettsiden med eksempelinnhold (kan være greit for å teste åssen ting fungerer), kan du skrive
 
 ```
 #!bash
