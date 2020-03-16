@@ -2,6 +2,8 @@
 
 [TOC]
 
+Troubleshooting: [Hopp til seksjon](#troubleshoot).
+
 For å komme i gang med å gjøre nablaweb enda bedre må du få satt opp utviklingsmiljøet ditt.
 Her kommer en rask guide for å gjøre det.
 
@@ -153,3 +155,14 @@ For å teste at dette fungerer, kjør `python manage.py test nablapps/nabladet`
 Neste gang du skal jobbe med nablaweb trenger du bare å kjøre `pipenv shell` og `python manage.py runserver` fra nablaweb-mappa. Husk også å kjøre `git pull` og `pipenv sync` regelmessig, slik at du får med deg de siste oppdateringene.
 
 Happy coding!
+
+## Troubleshooting <a name="troubleshoot"></a>
+### Siden ser "rar" ut.
+Det er trolig noe rart med bootstrap eller CSS.
+
+1. Ctrl-shift-R i nettleser. Refresher alt, og sletter cache (lagrede filer). Kan også prøve å slette cache i nettleser manuelt.
+2. I nablaweb-mappen din: `npm install`.
+3. I nablaweb-mappen din: `pipenv sync`.
+4. I nablaweb-mappen din: `pipenv run python manage.py collectstatic`. (Har trolig ikke noe å si, men mulig å prøve).
+5. Prøv private browser...
+6. Gråt
