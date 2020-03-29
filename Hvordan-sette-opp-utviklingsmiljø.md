@@ -164,5 +164,5 @@ Det er trolig noe rart med bootstrap eller CSS.
 2. I nablaweb-mappen din: `npm install`.
 3. I nablaweb-mappen din: `pipenv sync`.
 4. I nablaweb-mappen din: `pipenv run python manage.py collectstatic`. (Har trolig ikke noe å si, men mulig å prøve).
-5. Prøv private browser...
+5. Prøv private browser. Hvis dette fungerer, prøv å slette cache i nettleseren din. (Chrome)[https://support.google.com/accounts/answer/32050?co=GENIE.Platform%3DDesktop&hl=en]
 6. Gråt
