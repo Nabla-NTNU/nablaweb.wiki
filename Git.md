@@ -67,7 +67,7 @@ Om du skal gjøre en endring som fører til at ting brekker under arbeidet, elle
 ## Format på commit-loggene
 Det er mulig å lenke og endre på issues via tittelen på commit-meldinger ved hjelp av [[http://confluence.atlassian.com/display/BITBUCKET/Setting+Up+the+Bitbucket+Issues+Service|Bitbucket Issues Service]]
 
-Det er mulig å bruke flere format, men jeg anbefaler kun å bruke `fix (stenger issuen)`, `re eller ref (lenker til issuen)` `reopen (gjenåpner issuen)` for konsistens.
+Det er mulig å bruke flere format, men jeg anbefaler kun å bruke `fix (stenger issuen)`, `re eller ref (lenker til issuen)` `reopen (gjenåpner issuen)` for å være konsekvent.
 
 Eksempel:
 `Gjort det mulig å spise bacon / fix #123`
