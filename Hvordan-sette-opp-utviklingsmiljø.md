@@ -60,7 +60,7 @@ Vi bruker pipenv for å holde styr på python-pakker og virtualenv, du kan lese 
 For å installere python-pakkene vi bruker, kjør:
 ```
 #!bash
-pipenv sync
+pipenv sync --dev
 ```
 `pipenv sync` vil installere alle pakkene spessifisert i `Pipfile.lock` til en mappe et eller annet sted i hjemmeområdet ditt (vi bryr oss ikke om hvor).
 
