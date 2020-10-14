@@ -67,8 +67,8 @@ Etter dette steget skal det stå `root@babel:/srv/nablaweb#` eller tilsvarende m
 
 ### 7. venv
 
-`sudo -u (nablaweb|bokskap|...|jubileum) pipenv shell`
-der `(nablaweb|bokskap|...|jubileum)` er brukeren til den siden du skal oppdatere.
+`sudo -u (nablaweb|bokskap|testing_nablaweb|...|jubileum) pipenv shell`
+der `(nablaweb|bokskap|testing_nablaweb|...|jubileum)` er brukeren til den siden du skal oppdatere.
 
 venv er et virtuelt miljø [Virtual ENVironment]. Dette er et avhengighets-kontrollverktøy som brukes for å forsikre om at alle pakker og filer er kompatible. 
 
