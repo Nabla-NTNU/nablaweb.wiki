@@ -82,3 +82,9 @@ For å fjerne endringer fra en enkelt fil som ikke er committet, bruk `git check
 Hvis du har committet feilen, er det fremdeles mulig å fjerne committen, men det er lettere å bare fikse feilen og committe.
 
 Hvis du har pushet feilen, ikke prøv å fjerne den. Lag en ny commit.
+
+Source control is a powerful tool when teams are working on the same text based documents. We are using Git, an open-source distributed source code management system.
+
+### Some good sources for learning Git
+* [Pro git](https://git-scm.com/book/en/v2) a nice online book about Git
+* Code School's [Try Git](http://try.github.io/). Allows you to try and learn Git in browser through some simple examples.
