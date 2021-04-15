@@ -74,22 +74,22 @@ venv er et virtuelt miljø [Virtual ENVironment]. Dette er et avhengighets-kontr
 
 Etter dette steget skal det stå `(nablaweb-########) nablaweb@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen, der `########` er en streng med tegn.
 
-
-### 8. config.env (valgfritt)
-
-`source /etc/websites/nablaweb/config.env` OR `source /etc/websites/jubileum.nabla.no/config.env`
-
-Dette burde ikke være nødvendig for de følgende stegene (bortsett fra migrations?), men her henter man blant annet info om databasen (navn, bruker, passord). Dette er nødvendig viss man f.eks. vil bruke `python manage.py shell` for å se/endre info i databasen.
+Pipenv laster også inn `.env`-filen for oss, hvor blant annet info om databasen (navn, bruker, passord) ligger. Dette er nødvendig viss man f.eks. vil bruke `python manage.py shell` for å se/endre info i databasen.
 
 
-### 9a. collectstatic (valgfri)
+### 8. collectstatic (valgfri)
 
 `python manage.py collectstatic`
+
+Våre statiske filer serveres ikke gjennom django, men direkte med nginx.
+Dette betyr at de må ligge på riktig plass på serveren for at nginx skal finne dem.
+Dersom du har endret på statiske filer må du kopiere disse filene til dette riktige stedet.
+Dette gjøres med `collectstatic`-kommandoen.
 
 Denne spør kanskje om å overskrive eksisterende files; bare svar `yes`.
 
 
-### 9b. migrate (valgfri)
+### 9. migrate (valgfri)
 
 `python manage.py migrate`
 
