@@ -12,7 +12,7 @@ Du trenger en datamaskin med følgende installert:
 - **git**
 - **python 3.9**
 - **pip** Inkludert når du installerer python fra python.org (vanligst på Windows og Mac). 
-- **pipenv** Installeres med pip: `python3.6 -m pip install pipenv`)
+- **pipenv** Installeres med pip: `python3.9 -m pip install pipenv`)
 - [**npm**](https://www.npmjs.com/get-npm) På windows lastes det ned sammen med [node.js](https://nodejs.org). På Mac og Linux bør du bruke en package manager (f.eks. apt for Ubuntu eller brew på Mac, `sudo apt install npm`).
 
 Disse kommandoene må ligge i %PATH%.
