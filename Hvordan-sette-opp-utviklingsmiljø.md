@@ -82,6 +82,15 @@ pipenv shell
 Resten av denne siden vil forutsette at `pipenv shell`-kommandoen har blitt kjørt.
 
 
+## Installere pre-commit hooks ##
+Vi formaterer koden vår med `black` og `isort`, og sjekker kodekvalitet med `flake8`.
+For å slippe å gjøre dette manuelt hver gang du commiter kan du installere pre-commit hooks som gjør det for deg.
+Disse formaterer koden du committer, og sier eventuelt ifra om eventuelle feil fra `flake8`.
+```shell
+pre-commit install
+```
+
+
 ## Installere frontend pakker via npm ##
 Nablaweb bruker noen frontend-pakker, bl.a jQuery.
 Disse installeres ved å kjøre
