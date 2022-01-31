@@ -90,6 +90,13 @@ Disse formaterer koden du committer, og sier eventuelt ifra om eventuelle feil f
 pre-commit install
 ```
 
+Om linterene klager på github, men ikke lokalt, kan det hende at de kjører forskjellige versjoner.
+For å oppdatere versjonene som kjøres lokalt med pre-commit bruk:
+```shell
+pre-commit autoupdate
+```
+MERK: pipenv og pre-commit har uavhengige versjoner av alle linterene.
+
 
 ## Installere frontend pakker via npm ##
 Nablaweb bruker noen frontend-pakker, bl.a jQuery.
