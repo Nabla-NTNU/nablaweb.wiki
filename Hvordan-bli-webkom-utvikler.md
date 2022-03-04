@@ -1,4 +1,4 @@
-# Hvordan bli webkom utvikler
+
 
 Her er en liste over temaer som man burde kunne i Webkom. Under hvert tema ligger konkrete mål som kan gjennomføres. Det er ikke forventet at man skal klare det selv, så spør gjerne andre webkommere.  
 
