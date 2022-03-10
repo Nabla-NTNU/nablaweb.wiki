@@ -19,7 +19,7 @@ Nye webkomere begynner som `rekrutt`. Når du har fullført alle målene her kan
 #### Relasjonelle databaser, SQL
   - [ ] Fullfør alle utfordringene (Challange) på [Khan Academy's SQL kurs](https://www.khanacademy.org/computing/computer-programming/sql). Kan byttes ut med et tilsvarende kort introkurs i SQL.
 #### Kommandolinje
-  - [ ] Fullfør de fire første oppgavene av server-tutorial. (TODO: Hvor finnes dette)
+  - [ ] Fullfør de syv første oppgavene av `turing-guide`. Du starter guiden ved å logg inn på [turing.nabla.no]() via `ssh`. For å gjøre dette så må du passe på at du har bruker på `turing` 
   - [ ] Kjør nablaweb lokalt ([guide](https://github.com/Nabla-NTNU/nablaweb/wiki/Hvordan-sette-opp-utviklingsmilj%C3%B8))
 #### Django
   - [ ] Lag en liten statisk django app lokalt. Altså uten models. (Tips: [Din første Djanog app](https://docs.djangoproject.com/en/4.0/intro/tutorial01/))
