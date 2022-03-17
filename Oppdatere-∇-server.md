@@ -31,18 +31,23 @@ cd er Change Directory, en måte å endre mappen du står i (på den eksterne se
 Kan være nyttig om en ønsker å se den nåværende versjonen av siden.
 
 
-### 4. pull oppdateringer
+### 4. logg inn på rotbrukeren
 
-`(sudo) git pull (origin master)`
+`sudo su <brukernavn>` f. eks. `sudo su nablaweb`
 
-Username for 'https://bitbucket.org': `<username>`
+For å få tilgang til å endre på filene i mappa må vi logge på brukeren som eier mappa. For å gå ut av denne brukeren etterpå, skriver man `exit`.
 
-Password for 'https://<username>@bitbucket.org'`<password>`
-
-En Pull-forespørsel [Pull request] blir brukt til å oppdatere serveren. Det kan hende du trenger å bruke den forledende "SuperUser DO"-kommandoen for privilegier.
+Etter dette steget skal det stå `nablaweb@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
 
 
-### 5. sjekk git-status (valgfri)
+### 5. pull oppdateringer
+
+`git pull`
+
+Dersom du får en error som likner `error: cannot open .git/FETCH_HEAD: Permission denied` er eierskapet på mappa feil, da må du gå tilbake til din egen bruker og endre på eierskapet med f. eks. `sudo chown -R <username>:webapps /srv/<nettside>` f. eks. `sudo chown -R nablaweb:webapps /srv/nablaweb`. 
+
+
+### 6. sjekk git-status (valgfri)
 
 `git diff HEAD^`
 
@@ -51,24 +56,13 @@ Denne kan brukes til å se endringen mellom den nåværende og forrige commit-en
 
 ### OBS
 
-Steg 6-10 er bare nødvendig viss du har gjort endringer til statiske filer (css, javascript) eller modeller. Viss du bare har gjort endringer i HTML-koden eller andre mindre endringer, kan du hopper over disse stegene, og gå rett til hjem-mappa (steg 11).
+Steg 7-10 er bare nødvendig viss du har gjort endringer til statiske filer (css, javascript) eller modeller. Viss du bare har gjort endringer i HTML-koden eller andre mindre endringer, kan du hopper over disse stegene, og gå rett til hjem-mappa (steg 11).
 
-
-### 6. logg inn på rotbrukeren
-
-`sudo su`
-
-For å gjøre ting lettere for oss selv, går vi i superuser-modus. Dette gjøres med Switch User-kommandoen, `su <username>`. Lar man <username>-feltet stå blankt, velges rotbrukeren automatisk. Vi må selvsagt logge inn ved å skrive passordet til rotbrukeren, men dette kan overstyres med sudo-kommandoen. Når vi har logget inn har du alle rettigheter, så man må huske på å være ekstra forsiktig gjennom de neste stegene. For å gå ut av rotbrukeren, skriver man `exit`. Egentlig burde man logge inn på `nablajub`, men denne har (fremdeles) ikke de nødvendige rettighetene (f.eks. `collectistatic`, `git pull`)
-
-Et alternativ er å gjøre de neste stegene i din profil, men da må man skrive `sudo -E ./venv/bin/python` istedenfor bare `python`. `-E` gjør at variablene du har på din profil blir brukt (som ligger i venv og config.env).
-
-Etter dette steget skal det stå `root@babel:/srv/nablaweb#` eller tilsvarende mappe i terminalen.
 
 
 ### 7. venv
 
-`sudo -u (nablaweb|bokskap|testing_nablaweb|...|jubileum) pipenv shell`
-der `(nablaweb|bokskap|testing_nablaweb|...|jubileum)` er brukeren til den siden du skal oppdatere.
+`pipenv shell`
 
 venv er et virtuelt miljø [Virtual ENVironment]. Dette er et avhengighets-kontrollverktøy som brukes for å forsikre om at alle pakker og filer er kompatible. 
 
@@ -102,21 +96,21 @@ Viss du har gjort endringer i modeller så må disse legges til. Man burde også
 
 Vi trenger ikke lenger å være i det virtuelle miljøet (venv) lenger.
 
-Etter dette steget skal det stå `root@babel:/srv/nablaweb#` eller tilsvarende mappe i terminalen.
+Etter dette steget skal det stå `nablaweb@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
 
 
-### 11. logg ut av rotbrukeren
+### 11. logg ut av brukeren
 
 `exit`
 
-Vi trenger ikke lenger å være rotbruker i de neste stegene.
+Vi trenger ikke lenger å være bruker i de neste stegene.
 
 Etter dette steget skal det stå `<brukernavn>@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
 
 
 ### 12. restart serveren
 
-`(sudo) systemctl restart nablaweb` eller `(sudo) systemctl restart jubside`
+`sudo systemctl restart nablaweb` eller `sudo systemctl restart jubside`
 
 Denne restarter serveren med de nyeste endringene som er lagt til.
 
@@ -124,7 +118,7 @@ Denne restarter serveren med de nyeste endringene som er lagt til.
 
 ### 13. sjekk statusen tile nettsia (valgfri)
 
-`(sudo) systemctl status nablaweb`  (eventuelt: `(sudo) systemctl status jubside`)
+`systemctl status nablaweb`  (eventuelt: `systemctl status jubside`)
 
 Viss vi vil kan vi sjekke statusen til nettsiden (om den er online, osv.)
 
