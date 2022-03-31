@@ -8,7 +8,7 @@ Nye webkomere begynner som `rekrutt`. Når du har fullført alle målene her kan
   - [ ] Lag en statisk nettside med HTML og CSS, og publiser denne. For eksempel på [folk.ntnu.no/brukernavn](http://folk.ntnu.no). (Hint: [Lag nettside på folk-ntnu-no ](https://i.ntnu.no/wiki/-/wiki/Norsk/Lag+nettside+p%C3%A5+folk-ntnu-no))
   - [ ] Legg til interaktiv funksjonalitet på nettsiden din med JavasScript.
 #### Git, Github 
-Her er en [kort intro](https://github.com/kaprests/Gitkurs/blob/master/gitkurs.pdf) til git 
+Her er en [kort intro](https://raw.githubusercontent.com/kaprests/Gitkurs/master/gitkurs.pdf) til git 
   - [ ] Fullfør de 8 første nivåene av Git-kurset på [learngitbranching.js.org](https://learngitbranching.js.org). 
   - [ ] Bli en Git-master på [GitWars](https://github.com/Nabla-NTNU/GitWars)
 
