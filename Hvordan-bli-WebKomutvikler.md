@@ -22,8 +22,8 @@ Her er en [kort intro](https://raw.githubusercontent.com/kaprests/Gitkurs/master
   - [ ] Fullfør de syv første oppgavene av `turing-guide`. Du starter guiden ved å logg inn på [turing.nabla.no]() via `ssh`, og deretter skrive inn `turing-guide`. For å gjøre dette så må du passe på at du har bruker på `turing` 
   - [ ] Kjør nablaweb lokalt ([guide](https://github.com/Nabla-NTNU/nablaweb/wiki/Hvordan-sette-opp-utviklingsmilj%C3%B8))
 #### Django
-  - [ ] Lag en liten statisk django app lokalt. Altså uten models. (Tips: [Din første Djanog app](https://docs.djangoproject.com/en/4.0/intro/tutorial01/))
-  - [ ] Utvid appen med models. (Her teller ikke poll appen)
+  - [ ] Lag en liten statisk django app lokalt. Altså uten models. (Tips: [Din første Django app](https://docs.djangoproject.com/en/4.0/intro/tutorial01/))
+  - [ ] Utvid appen med models.
 
 ### Endelig mål
 
