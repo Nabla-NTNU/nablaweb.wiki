@@ -108,7 +108,7 @@ npm install
 mens du står i samme mappe som fila package.json
 
 ## Sett opp database ##
-Vanligvis kjører nablasiden på en mysql-database, men for utvikling bruker vi sqlite3.
+Vanligvis kjører nablasiden på en MariaDB-database, men for utvikling bruker vi sqlite3.
 For å lage en database og sette opp alle tabeller og felt må du migrere. Dette gjør du ved å kjøre kommandoen:
 ```
 #!bash
