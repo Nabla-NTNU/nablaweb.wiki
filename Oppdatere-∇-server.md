@@ -8,20 +8,18 @@ kommandoer omgitt av () er valgfrie;
 
 ### 1. ssh til serveren
 
-`ssh <username>@babel.nabla.no`
+`ssh -i <path/to/key_file> <brukernavn>@hemmer.nabla.no`
 
-`<password>`
+ssh er Secure SHell; en måte å sikkert koble seg til eksterne servere.
+Dette krever at du allerede har fått opprettet en bruker på serveren.
 
-ssh er Secure SHell; en måte å sikkert koble seg til eksterne servere. Dette krever at du allerede har fått opprettet en bruker på serveren.
-
-Etter dette steget skal det stå `<brukernavn>@babel:~$` i terminalen.
-
+Etter dette steget skal det stå `<brukernavn>@hemmer:~$` i terminalen.
 
 ### 2. gå til sidemappa
 
-`cd /srv/nablaweb` OR `cd /srv/jubileum.nabla.no`
+`cd /srv/nablaweb` OR `cd /srv/nablarevyen`
 
-cd er Change Directory, en måte å endre mappen du står i (på den eksterne serveren). I ugangspunktet skal du være plasssert i "~" (kanskje bedre kjent som "hjem/heim" [home]). Den innledende "/" er rot-mappa [root-directory], så stien er en en *absolutt sti* [absolute path]. Fjernes denne får man en *relativ sti* [relative path], altså `cd ~/srv/jubileum.nabla.no`, som kanskje ikke engang eksisterer.
+cd er Change Directory, en måte å endre mappen du står i (på den eksterne serveren). I ugangspunktet skal du være plasssert i "~" (kanskje bedre kjent som "hjem/heim" [home]). Den innledende "/" er rot-mappa [root-directory], så stien er en en *absolutt sti* [absolute path]. Fjernes denne får man en *relativ sti* [relative path], altså `cd ~/srv/nablarevyen`, som kanskje ikke engang eksisterer.
 
 
 ### 3. sjekk git-statusen (valgfri)
@@ -37,7 +35,7 @@ Kan være nyttig om en ønsker å se den nåværende versjonen av siden.
 
 For å få tilgang til å endre på filene i mappa må vi logge på brukeren som eier mappa. For å gå ut av denne brukeren etterpå, skriver man `exit`.
 
-Etter dette steget skal det stå `nablaweb@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
+Etter dette steget skal det stå `nablaweb@hemmer:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
 
 
 ### 5. pull oppdateringer
@@ -66,7 +64,7 @@ Steg 7-10 er bare nødvendig viss du har gjort endringer til statiske filer (css
 
 venv er et virtuelt miljø [Virtual ENVironment]. Dette er et avhengighets-kontrollverktøy som brukes for å forsikre om at alle pakker og filer er kompatible. 
 
-Etter dette steget skal det stå `(nablaweb-########) nablaweb@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen, der `########` er en streng med tegn.
+Etter dette steget skal det stå `(nablaweb-########) nablaweb@hemmer:/srv/nablaweb$` eller tilsvarende mappe i terminalen, der `########` er en streng med tegn.
 
 Pipenv laster også inn `.env`-filen for oss, hvor blant annet info om databasen (navn, bruker, passord) ligger. Dette er nødvendig viss man f.eks. vil bruke `python manage.py shell` for å se/endre info i databasen.
 
@@ -96,7 +94,7 @@ Viss du har gjort endringer i modeller så må disse legges til. Man burde også
 
 Vi trenger ikke lenger å være i det virtuelle miljøet (venv) lenger.
 
-Etter dette steget skal det stå `nablaweb@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
+Etter dette steget skal det stå `nablaweb@hemmer:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
 
 
 ### 11. logg ut av brukeren
@@ -105,12 +103,12 @@ Etter dette steget skal det stå `nablaweb@babel:/srv/nablaweb$` eller tilsvaren
 
 Vi trenger ikke lenger å være bruker i de neste stegene.
 
-Etter dette steget skal det stå `<brukernavn>@babel:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
+Etter dette steget skal det stå `<brukernavn>@hemmer:/srv/nablaweb$` eller tilsvarende mappe i terminalen.
 
 
 ### 12. restart serveren
 
-`sudo systemctl restart nablaweb` eller `sudo systemctl restart jubside`
+`sudo systemctl restart nablaweb` eller `sudo systemctl restart nablarevyen`
 
 Denne restarter serveren med de nyeste endringene som er lagt til.
 
@@ -118,7 +116,7 @@ Denne restarter serveren med de nyeste endringene som er lagt til.
 
 ### 13. sjekk statusen tile nettsia (valgfri)
 
-`systemctl status nablaweb`  (eventuelt: `systemctl status jubside`)
+`systemctl status nablaweb`  (eventuelt: `systemctl status nablarevyen`)
 
 Viss vi vil kan vi sjekke statusen til nettsiden (om den er online, osv.)
 
