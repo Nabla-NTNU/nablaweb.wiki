@@ -68,6 +68,10 @@ ssh <brukernavn>@hemmer.nabla.no
 
 Nå har du tilgang til Hemmer! 🚀
 
+
+***
+
+
 ## Konfigurere SSH for Enkel Pålogging  
 
 For å forenkle tilkoblingen kan du opprette en **SSH-konfigurasjonsfil**, slik at du kan koble til Hemmer ved å skrive `ssh hemmer` i stedet for `ssh <brukernavn>@hemmer.nabla.no`.  
