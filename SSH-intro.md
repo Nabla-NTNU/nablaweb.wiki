@@ -1,10 +1,10 @@
-# Koble til Hemmer via SSH  
+# Koble til hemmer via SSH  
 
-Denne guiden forklarer hvordan du kobler til serveren **Hemmer** (`hemmer.nabla.no`) via SSH.  
+Denne guiden forklarer hvordan du kobler til serveren **hemmer** (`hemmer.nabla.no`) via SSH.  
 
 ## Forutsetninger  
 Før du kan koble til, må du:  
-1. Ha en brukerkonto på Hemmer.  
+1. Ha en brukerkonto på hemmer.  
 2. Ha fått din **offentlige SSH-nøkkel** importert av en serveradministrator.  
 
 ---
@@ -46,10 +46,10 @@ Den private nøkkelen er *privat*!
 
 ---
 
-## Koble til Hemmer  
+## Koble til hemmer  
 
 ### Steg 1: Logg inn  
-Når nøkkelen er importert, kobler du til Hemmer med:  
+Når nøkkelen er importert, kobler du til hemmer med:  
 
 ```sh
 ssh -i ~/.ssh/id_ed25519 <brukernavn>@hemmer.nabla.no
@@ -66,7 +66,7 @@ ssh <brukernavn>@hemmer.nabla.no
 ```
 
 
-Nå har du tilgang til Hemmer! 🚀
+Nå har du tilgang til hemmer! 🚀
 
 
 ***
@@ -99,8 +99,8 @@ Host hemmer
 - Trykk `Esc` for å gå ut av **insert mode**.  
 - Skriv `:wq` og trykk `Enter` for å lagre og lukke filen.  
 
-### Steg 4: Test tilkoblingen  
-Nå kan du koble til Hemmer med:  
+### Steg 4: Test tilkoblingen 
+Nå kan du koble til hemmer med:
 
 ```sh
 ssh hemmer
