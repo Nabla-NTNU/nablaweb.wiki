@@ -45,7 +45,7 @@ Du kan også skrive flere paragrafer, en stor blokk er vanskelig å lese.
   * `git push` for å dele endringene med resten av teamet.
 
 ## Arbeidsflyt ved stor endring
-Om du skal gjøre en endring som fører til at ting brekker under arbeidet, eller du ikke er sikker på om du skal beholde endringen, burde du likevel committe flere ganger. Derfor: Bruk branches. [[http://nvie.com/posts/a-successful-git-branching-model/|Les mer om arbeidsflyten ved bruk av branches]]. Kort sagt:
+Om du skal gjøre en endring som fører til at ting brekker under arbeidet, eller du ikke er sikker på om du skal beholde endringen, burde du likevel committe flere ganger. Derfor: Bruk branches. Kort sagt:
  * `git branch my_feature` for å lage en branch
  * `git checkout my_feature` for å bytte til branchen.
  * Gjør endringer
