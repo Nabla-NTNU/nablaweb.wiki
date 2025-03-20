@@ -2,27 +2,16 @@
 
 ## Hvordan komme i gang
 
-1. Lag/finn SSH-nøklene dine. / Alternativ: Bruk HTTPS fremfor SSH, og logg inn med Bitbucket-passordet ditt.
+1. Lag/finn SSH-nøklene dine. [Her](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) er github sin dokumentasjon for dette.
   * Bruk en allerede eksisterende nøkkel
 eller
   * Generer keys (id_rsa og id_rsa.pub) med `ssh-keygen -t rsa` eller PuTTYgen
 
-2. Legg den offentlige nøkkelen til Bitbucket-brukeren din.
+2. Legg den offentlige nøkkelen til github-brukeren din. [Her](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) er github sin dokumentasjon for dette.
   * Om du bruker PuTTYgen må du konvertere ssh2-rsa.pub til ordinært format.
 
-3. Koble til repositoriet
-  * Om du allerede har en lokal kopi, endre remote url.
-`
-git remote set-url origin git@bitbucket.org:webkom/nablaweb.git
-`
-  * Om du ikke har en lokal kopi, klon repositoriet.
-`
-git clone git@bitbucket.org:webkom/nablaweb.git
-`
-  * Eller hvis du bruker https:
-`
-git clone https://andreros@bitbucket.org/webkom/nablaweb.git
-`
+3. Klon repositoriet: Se [her](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+for github sin dokumentasjon.
 
 4. Gi deg selv et brukernavn og mail
 
@@ -63,16 +52,6 @@ Om du skal gjøre en endring som fører til at ting brekker under arbeidet, elle
  * Commit. Endringen lagres kun i branchen.
  * Når my_feature er presentabel nok til å inkluderes i en høyere branch (dev eller master), bruk `git checkout master` for å endre branch, og så `git merge --no-ff my_feature` for å inkludere endringene i den nåværende branchen.
  * Løs konflikter, og sjekk at ting fungerer før du pusher.
-
-## Format på commit-loggene
-Det er mulig å lenke og endre på issues via tittelen på commit-meldinger ved hjelp av [[http://confluence.atlassian.com/display/BITBUCKET/Setting+Up+the+Bitbucket+Issues+Service|Bitbucket Issues Service]]
-
-Det er mulig å bruke flere format, men jeg anbefaler kun å bruke `fix (stenger issuen)`, `re eller ref (lenker til issuen)` `reopen (gjenåpner issuen)` for å være konsekvent.
-
-Eksempel:
-`Gjort det mulig å spise bacon / fix #123`
-
-Bruk dette.
 
 ## Gjort en feil?
 For å fjerne alle endringer som ikke er committet, bruk `git reset --hard`.
