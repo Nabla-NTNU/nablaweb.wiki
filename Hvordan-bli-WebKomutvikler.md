@@ -20,7 +20,7 @@ Her er en [kort intro](https://raw.githubusercontent.com/kaprests/Gitkurs/master
   - [ ] Fullfør alle utfordringene (Challange) på [Khan Academy's SQL kurs](https://www.khanacademy.org/computing/computer-programming/sql). Kan byttes ut med et tilsvarende kort introkurs i SQL.
 #### Kommandolinje
   - [ ] Fullfør de syv første oppgavene av `turing-guide`. Du starter guiden ved å logg inn på testserveren *euklid* via `ssh`,
- og deretter skrive inn `turing-guide`. For å gjøre dette så må du passe på at du har bruker på `euklid`, spør en webkomutvikler om du ikke har fått dette. 
+ og deretter skrive inn `turing-guide`. For å gjøre dette så må du passe på at du har bruker på `euklid`. Spør en webkomutvikler om du ikke har bruker her. 
   - [ ] Kjør nablaweb lokalt ([guide](https://github.com/Nabla-NTNU/nablaweb/wiki/Hvordan-sette-opp-utviklingsmilj%C3%B8))
 #### Django
   - [ ] Lag en liten statisk django app lokalt. Altså uten models. (Tips: [Din første Django app](https://docs.djangoproject.com/en/4.0/intro/tutorial01/))
