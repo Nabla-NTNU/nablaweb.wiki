@@ -17,6 +17,7 @@ for github sin dokumentasjon.
 
 `
 git config (--global) user.name "_ditt_viste_navn_"
+
 git config (--global) user.email _din_viste_email_
 `
 
