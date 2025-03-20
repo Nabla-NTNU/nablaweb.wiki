@@ -15,11 +15,10 @@ for github sin dokumentasjon.
 
 4. Gi deg selv et brukernavn og mail
 
-`
+```
 git config (--global) user.name "_ditt_viste_navn_"
-
 git config (--global) user.email _din_viste_email_
-`
+```
 
 Viss du bare vil bruke dette navnet og mailen for denne repoen, kan du fjerne `--global`, men viss du vil bruke det for alle, kan du beholde dette.
 
