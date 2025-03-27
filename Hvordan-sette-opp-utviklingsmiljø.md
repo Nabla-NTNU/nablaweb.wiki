@@ -1,9 +1,5 @@
 # Hvordan komme i gang med nablaweb #
 
-[TOC]
-
-Troubleshooting: [Hopp til seksjon](#troubleshoot).
-
 For å komme i gang med å gjøre nablaweb enda bedre må du få satt opp utviklingsmiljøet ditt.
 Her kommer en rask guide for å gjøre det.
 
