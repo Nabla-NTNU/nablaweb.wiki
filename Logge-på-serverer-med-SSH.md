@@ -1,6 +1,3 @@
-# Logge på server
-> Oppdatert 21. Fed 2026
-
 Per i dag har vi de fleste serverene våres bak `euler`.
 
 ### Nøkler    
